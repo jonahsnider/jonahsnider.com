@@ -28,7 +28,7 @@
 	"devDependencies": {
 		"@astrojs/ts-content-mapper": "0.2.1",
 		"@types/node": "26.6.12",
-		"knip": "6.52.0",
+		"knip": "6.55.0",
 		"oxfmt": "0.82.0",
 		"oxlint": "1.97.0",
 		"oxlint-tsgolint": "7.0.2009",
