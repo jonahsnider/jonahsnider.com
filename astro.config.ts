@@ -7,5 +7,8 @@ export default defineConfig({
 	build: { format: 'file' },
 	vite: {
 		plugins: [tailwindcss()],
+		server: {
+			warmup: { ssrFiles: ['./src/layouts/Layout.astro', './src/styles/global.css'] },
+		},
 	},
 });
