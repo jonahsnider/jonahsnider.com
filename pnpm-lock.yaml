@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@fontsource-variable/inter':
-        specifier: 6.0.2
-        version: 6.0.2
+        specifier: 6.0.3
+        version: 6.0.3
       '@fontsource-variable/rubik':
         specifier: 6.0.1
         version: 6.0.1
@@ -670,8 +670,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@fontsource-variable/inter@6.0.2':
-    resolution: {integrity: sha512-uAlj+iKhhJb1UCISBoaEvsUrZXHK/ku2MP63EB9jTkODXic6Huob0PSAkXhWLuGEN7Ug5lpjDtGF/T56ku3tNA==}
+  '@fontsource-variable/inter@6.0.3':
+    resolution: {integrity: sha512-QzlUocp2GxMmIfps17LnUZytDXffgL7UM+1t2h36j0am6bKF1WMsyaBspS5/J3vTF6me+IIyvO0xzKwE82dkDw==}
 
   '@fontsource-variable/rubik@6.0.1':
     resolution: {integrity: sha512-ZF9nloUYmItOc4O5QcLV4Lst+HGJ02vc/H+8Fp+87bRJCDg5SCpHDVqWvwG00oucRIdJptHJsIuIOJDuNdDzwg==}
@@ -3164,7 +3164,7 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@fontsource-variable/inter@6.0.2': {}
+  '@fontsource-variable/inter@6.0.3': {}
 
   '@fontsource-variable/rubik@6.0.1': {}
 
